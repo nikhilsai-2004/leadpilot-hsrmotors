@@ -74,6 +74,6 @@ HSR Motors receives leads from multiple platforms — Facebook, Google, Twitter,
 
 ## 👤 Author
 
-**Your Name**  
+**Lagisetty Nikhil Sai**  
 Product Analyst Assignment — HSR Motors  
 February 2026
